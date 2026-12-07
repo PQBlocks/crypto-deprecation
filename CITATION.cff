@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "pqblocks-crypto-deprecation"
+version: "0.1.0"
+license: Apache-2.0
+repository-code: "https://github.com/PQBlocks/crypto-deprecation"
+authors:
+  - name: "Govind Dubey"
+    email: "govinddubeycse+pqblocks@gmail.com"
+  - name: "The PQBlocks Authors"
+keywords:
+  - post-quantum
+  - pqc
+  - deprecation-calendar
+  - nist
+  - bsi
+  - sp800-131a
+  - compliance
+abstract: "Queryable cryptographic algorithm deprecation calendar for NIST SP 800-131A, NIST IR 8547, FIPS 203, and BSI TR-02102-1."

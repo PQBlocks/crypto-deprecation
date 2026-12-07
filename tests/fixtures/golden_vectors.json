@@ -1,0 +1,86 @@
+[
+  {
+    "algorithm": "RSA-3072",
+    "date": "2025-06-15",
+    "jurisdiction": "NIST",
+    "expected_status": "acceptable",
+    "rationale": "RSA-3072 acceptable for digital signature generation and verification until 2030-12-31 per NIST SP 800-131A Rev 2, Table 2"
+  },
+  {
+    "algorithm": "RSA-3072",
+    "date": "2031-01-15",
+    "jurisdiction": "NIST",
+    "expected_status": "deprecated",
+    "rationale": "RSA-3072 deprecated after 2030-12-31 per NIST SP 800-131A Rev 2, Table 2; NIST IR 8547 mandates PQC adoption by 2030-12-31 for key establishment and 2031-12-31 for digital signatures"
+  },
+  {
+    "algorithm": "ECDSA-P256",
+    "date": "2025-06-15",
+    "jurisdiction": "NIST",
+    "expected_status": "acceptable",
+    "rationale": "ECDSA-P256 has len(n) >= 224 (256 bits), acceptable per NIST SP 800-131A Rev 2, Table 2"
+  },
+  {
+    "algorithm": "SHA-1",
+    "date": "2025-06-15",
+    "jurisdiction": "NIST",
+    "expected_status": "acceptable",
+    "rationale": "SHA-1 acceptable for digital signature generation and verification before 2030-12-31 per NIST SP 800-131A Rev 2, Table 2 (disallowed after that date)"
+  },
+  {
+    "algorithm": "SHA-1",
+    "date": "2031-01-15",
+    "jurisdiction": "NIST",
+    "expected_status": "disallowed",
+    "rationale": "SHA-1 disallowed for digital signature generation after 2030-12-31 per NIST SP 800-131A Rev 2, Table 2"
+  },
+  {
+    "algorithm": "ML-KEM-768",
+    "date": "2025-06-15",
+    "jurisdiction": "NIST",
+    "expected_status": "acceptable",
+    "rationale": "ML-KEM-768 per FIPS 203 (published 2024-08-13); no deprecation in NIST SP 800-131A Rev 2"
+  },
+  {
+    "algorithm": "ML-KEM-768",
+    "date": "2031-01-15",
+    "jurisdiction": "NIST",
+    "expected_status": "acceptable",
+    "rationale": "ML-KEM-768 is a post-quantum KEM; per NIST IR 8547 deprecation window (through 2030) and continued allowance post-migration"
+  },
+  {
+    "algorithm": "X25519",
+    "date": "2025-06-15",
+    "jurisdiction": "NIST",
+    "expected_status": "acceptable",
+    "rationale": "X25519 has > 128 bits of classical security per NIST SP 800-57; acceptable per NIST SP 800-131A Rev 2"
+  },
+  {
+    "algorithm": "X25519",
+    "date": "2031-01-15",
+    "jurisdiction": "NIST",
+    "expected_status": "deprecated",
+    "rationale": "NIST IR 8547 mandates PQC migration by 2030-12-31; X25519 (ECC) deprecated after 2030 for key establishment per IR 8547"
+  },
+  {
+    "algorithm": "RSA-2048",
+    "date": "2025-06-15",
+    "jurisdiction": "BSI",
+    "expected_status": "acceptable",
+    "rationale": "BSI TR-02102-1 (2026-01) recommends RSA >= 3000 bits for high protection; RSA-2048 acceptable for moderate protection"
+  },
+  {
+    "algorithm": "RSA-4096",
+    "date": "2031-01-15",
+    "jurisdiction": "BSI",
+    "expected_status": "acceptable",
+    "rationale": "BSI TR-02102-1 (2026-01) recommends RSA >= 3000 bits for high protection class; RSA-4096 meets this through 2031"
+  },
+  {
+    "algorithm": "ECDH-P256",
+    "date": "2031-01-15",
+    "jurisdiction": "BSI",
+    "expected_status": "deprecated",
+    "rationale": "BSI TR-02102-1 (2026-01) requires EC >= 250 bits classic security; migration to quantum-safe by 2030/2031"
+  }
+]

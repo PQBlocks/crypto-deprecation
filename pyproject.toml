@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools>=68.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pqblocks-crypto-deprecation"
+version = "0.1.0"
+description = "Queryable cryptographic algorithm deprecation calendar for NIST SP 800-131A, NIST IR 8547, FIPS 203, and BSI TR-02102-1."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [
+    {name = "Govind Dubey", email = "govinddubeycse+pqblocks@gmail.com"}
+]
+maintainers = [
+    {name = "Govind Dubey", email = "govinddubeycse+pqblocks@gmail.com"}
+]
+requires-python = ">=3.10"
+keywords = [
+    "post-quantum",
+    "pqc",
+    "deprecation-calendar",
+    "nist",
+    "bsi",
+    "fips-203",
+    "sp800-131a",
+    "compliance",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Security :: Cryptography",
+    "Topic :: Software Development :: Compliance",
+]
+dependencies = []
+
+[project.scripts]
+pqblocks-deprecation = "pqblocks_crypto_deprecation.cli:main"
+
+[project.optional-dependencies]
+test = [
+    "pytest>=8.0.0",
+    "hypothesis>=6.100.0",
+]
+
+[project.urls]
+Homepage = "https://pqblocks.github.io"
+Documentation = "https://pqblocks.github.io"
+Repository = "https://github.com/PQBlocks/crypto-deprecation"
+Issues = "https://github.com/PQBlocks/crypto-deprecation/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["pqblocks_crypto_deprecation"]
+
+[tool.setuptools.package-data]
+pqblocks_crypto_deprecation = ["py.typed"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
