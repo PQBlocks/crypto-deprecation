@@ -3,6 +3,9 @@
 [![Status: Stable](https://img.shields.io/badge/status-Stable-059669.svg)](https://pqblocks.github.io)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 [![Python: >=3.10](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13%20%7C%203.14-blue)](https://github.com/PQBlocks/crypto-deprecation)
+[![CI](https://github.com/PQBlocks/crypto-deprecation/actions/workflows/ci.yml/badge.svg)](https://github.com/PQBlocks/crypto-deprecation/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/pqblocks-crypto-deprecation.svg)](https://pypi.org/project/pqblocks-crypto-deprecation/)
+[![Docs](https://img.shields.io/badge/docs-pqblocks.github.io-0f172a.svg)](https://pqblocks.github.io/packages/crypto-deprecation/)
 
 A deterministic, zero-dependency cryptographic algorithm deprecation calendar engine. Given an `(algorithm, jurisdiction, date)` tuple, `pqblocks-crypto-deprecation` returns the compliance status (`acceptable`, `deprecated`, or `disallowed`) under published **NIST** and **BSI** standards along with exact primary-source citations.
 
@@ -97,6 +100,8 @@ sequenceDiagram
 ---
 
 ## Installation
+
+**PyPI:** [https://pypi.org/project/pqblocks-crypto-deprecation/](https://pypi.org/project/pqblocks-crypto-deprecation/) · **Docs:** [https://pqblocks.github.io/packages/crypto-deprecation/](https://pqblocks.github.io/packages/crypto-deprecation/)
 
 Install from source (Python 3.10+):
 
